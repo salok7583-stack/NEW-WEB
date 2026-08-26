@@ -1,0 +1,6 @@
+{
+  "name": "Mehak's Magical Krishna Garden",
+  "description": "An enchanting, interactive 3D surprise garden website celebrating Lord Krishna devotion, friendship memories, and magical moments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
